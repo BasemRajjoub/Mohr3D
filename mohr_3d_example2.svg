@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="white"/>
+
+  <!-- Mohr's Circle in 3D -->
+
+  <!-- Y-axis -->
+  <line x1="368.9049464217157" y1="80.0" x2="368.9049464217157" y2="520.0" stroke="black" stroke-width="2"/>
+  <!-- X-axis -->
+  <line x1="80.0" y1="300.0" x2="720.0" y2="300.0" stroke="black" stroke-width="2"/>
+  <line x1="13.413610073745687" y1="295.0" x2="13.413610073745687" y2="305.0" stroke="black" stroke-width="1"/>
+  <text x="13.413610073745687" y="320.0" text-anchor="middle" font-size="12" fill="black">-200</text>
+  <line x1="191.1592782477307" y1="295.0" x2="191.1592782477307" y2="305.0" stroke="black" stroke-width="1"/>
+  <text x="191.1592782477307" y="320.0" text-anchor="middle" font-size="12" fill="black">-100</text>
+  <line x1="368.9049464217157" y1="295.0" x2="368.9049464217157" y2="305.0" stroke="black" stroke-width="1"/>
+  <text x="368.9049464217157" y="320.0" text-anchor="middle" font-size="12" fill="black">0</text>
+  <line x1="546.6506145957007" y1="295.0" x2="546.6506145957007" y2="305.0" stroke="black" stroke-width="1"/>
+  <text x="546.6506145957007" y="320.0" text-anchor="middle" font-size="12" fill="black">100</text>
+  <line x1="363.9049464217157" y1="544.4002937392294" x2="373.9049464217157" y2="544.4002937392294" stroke="black" stroke-width="1"/>
+  <text x="358.9049464217157" y="549.4002937392294" text-anchor="end" font-size="12" fill="black">-200</text>
+  <line x1="363.9049464217157" y1="422.20014686961474" x2="373.9049464217157" y2="422.20014686961474" stroke="black" stroke-width="1"/>
+  <text x="358.9049464217157" y="427.20014686961474" text-anchor="end" font-size="12" fill="black">-100</text>
+  <line x1="363.9049464217157" y1="177.79985313038532" x2="373.9049464217157" y2="177.79985313038532" stroke="black" stroke-width="1"/>
+  <text x="358.9049464217157" y="182.79985313038532" text-anchor="end" font-size="12" fill="black">100</text>
+  <text x="400.0" y="590" text-anchor="middle" font-size="16" font-style="italic" fill="black">σ [MPa]</text>
+  <text x="20" y="300.0" text-anchor="middle" font-size="16" font-style="italic" fill="black" transform="rotate(-90 20 300.0)">τ [MPa]</text>
+
+  <!-- Mohr Circles -->
+  <circle cx="500.0265833923588" cy="300.0" r="131.1005825206487" fill="none" stroke="red" stroke-width="2"/>
+  <line x1="500.0265833923588" y1="209.86834951705399" x2="500.0265833923588" y2="390.131650482946" stroke="red" stroke-width="1"/>
+  <circle cx="400.0" cy="300.0" r="231.1271659130075" fill="none" stroke="blue" stroke-width="2"/>
+  <line x1="400.0" y1="141.10007343480734" x2="400.0" y2="458.89992656519263" stroke="blue" stroke-width="1"/>
+  <circle cx="268.89941747935126" cy="300.0" r="100.02658339235876" fill="none" stroke="green" stroke-width="2"/>
+  <line x1="268.89941747935126" y1="231.23172391775338" x2="268.89941747935126" y2="368.76827608224664" stroke="green" stroke-width="1"/>
+
+  <!-- Principal Stress Labels -->
+  <rect x="598.7271659130075" y="268.0" width="64.8" height="16" fill="white" fill-opacity="0.8" stroke="none"/>
+  <text x="631.1271659130075" y="280.0" text-anchor="middle" font-size="12" fill="black">σ₁=147.53</text>
+  <rect x="343.72600087171" y="268.0" width="50.4" height="16" fill="white" fill-opacity="0.8" stroke="none"/>
+  <text x="368.92600087171" y="280.0" text-anchor="middle" font-size="12" fill="black">σ₂=0.01</text>
+  <rect x="132.87283408699255" y="268.0" width="72.0" height="16" fill="white" fill-opacity="0.8" stroke="none"/>
+  <text x="168.87283408699255" y="280.0" text-anchor="middle" font-size="12" fill="black">σ₃=-112.54</text>
+
+  <!-- Circle Parameters -->
+  <rect x="449.62658339235884" y="187.86834951705399" width="100.8" height="16" fill="white" fill-opacity="0.8" stroke="none"/>
+  <text x="500.0265833923588" y="199.86834951705399" text-anchor="middle" font-size="12" fill="red">(73.77, 73.76)</text>
+  <rect x="346.0" y="119.10007343480734" width="108.0" height="16" fill="white" fill-opacity="0.8" stroke="none"/>
+  <text x="400.0" y="131.10007343480734" text-anchor="middle" font-size="12" fill="blue">(17.49, 130.03)</text>
+  <rect x="214.89941747935126" y="209.23172391775338" width="108.0" height="16" fill="white" fill-opacity="0.8" stroke="none"/>
+  <text x="268.89941747935126" y="221.23172391775338" text-anchor="middle" font-size="12" fill="green">(-56.26, 56.28)</text>
+
+  <!-- Stress Metrics -->
+  <rect x="68.07283408699256" y="97.10007343480734" width="201.6" height="18" fill="white" fill-opacity="0.8" stroke="none"/>
+  <text x="168.87283408699255" y="111.10007343480734" text-anchor="start" font-size="14" fill="black">σᵥₘ (Von Mises) = 225.90</text>
+  <rect x="76.47283408699256" y="117.10007343480734" width="184.79999999999998" height="18" fill="white" fill-opacity="0.8" stroke="none"/>
+  <text x="168.87283408699255" y="131.10007343480734" text-anchor="start" font-size="14" fill="black">τₘₐₓ (Tresca) = 130.03</text>
+</svg>
